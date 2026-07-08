@@ -47,5 +47,5 @@ document.getElementById('contactForm').addEventListener('submit', function (e) {
   }
 
   const body = `From: ${name}\nEmail: ${email}\n\n${message}`;
-  window.location.href = `mailto:your-email@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:ahmed.meklad.news@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
