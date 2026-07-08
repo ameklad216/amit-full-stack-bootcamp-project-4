@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Freelance Full-Stack Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero d-flex align-items-center">
+    <div class="container text-center text-md-start">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <p class="hero-greeting mb-2">Hi, I'm</p>
+          <h1 class="hero-name mb-3">Your Name</h1>
+          <h2 class="hero-title mb-4">Freelance Full-Stack Developer</h2>
+          <p class="hero-description lead mb-4">
+            I build modern, scalable web applications with clean code and great user experiences.
+            Specializing in React, Node.js, and PostgreSQL.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-accent btn-lg me-3 mb-2">Hire Me</a>
+            <a href="#projects" class="btn btn-outline-light btn-lg mb-2">View My Work</a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center mt-5 mt-lg-0">
+          <div class="hero-image-placeholder">
+            <i class="fas fa-code fa-5x"></i>
+            <p class="mt-3">&lt;coder /&gt;</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">About Me</h2>
+      <div class="row align-items-center">
+        <div class="col-lg-5 text-center mb-4 mb-lg-0">
+          <div class="about-image-placeholder">
+            <i class="fas fa-user-tie fa-6x"></i>
+            <p class="mt-2 text-muted">[Your Photo]</p>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <p class="lead fw-semibold">Hello! I'm a passionate full-stack developer with experience building modern web applications from concept to deployment.</p>
+          <p>I specialize in creating clean, responsive, and performant web applications using JavaScript/TypeScript across the entire stack. My expertise spans frontend development with React, backend APIs with Node.js and Express.js, and database design with PostgreSQL.</p>
+          <p>I love turning complex problems into simple, beautiful solutions. Whether it's building a RESTful API from scratch, designing an intuitive user interface, or optimizing database queries — I bring precision and care to every line of code.</p>
+          <p>As a freelancer, I've helped startups and small businesses bring their digital products to life. I'm always open to new challenges and collaborations.</p>
+          <a href="#contact" class="btn btn-accent mt-3">Let's Work Together</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Skills &amp; Technologies</h2>
+      <div class="row justify-content-center g-4">
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card text-center">
+            <i class="fab fa-html5 fa-3x" style="color:#e34f26;"></i>
+            <h6 class="mt-3">HTML</h6>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card text-center">
+            <i class="fab fa-css3-alt fa-3x" style="color:#1572b6;"></i>
+            <h6 class="mt-3">CSS</h6>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card text-center">
+            <i class="fab fa-js fa-3x" style="color:#f7df1e;"></i>
+            <h6 class="mt-3">JavaScript</h6>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card text-center">
+            <i class="fab fa-node-js fa-3x" style="color:#339933;"></i>
+            <h6 class="mt-3">Node.js</h6>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card text-center">
+            <i class="fas fa-server fa-3x" style="color:#000;"></i>
+            <h6 class="mt-3">Express.js</h6>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card text-center">
+            <i class="fas fa-database fa-3x" style="color:#336791;"></i>
+            <h6 class="mt-3">PostgreSQL</h6>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="skill-card text-center">
+            <i class="fab fa-react fa-3x" style="color:#61dafb;"></i>
+            <h6 class="mt-3">React</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Featured Projects</h2>
+      <div class="row g-4">
+
+        <!-- Project 1 -->
+        <div class="col-lg-6">
+          <div class="project-card card h-100 border-0 shadow-sm">
+            <img src="https://placehold.co/600x400/1a1a2e/e94560?text=TaskFlow" class="card-img-top" alt="TaskFlow">
+            <div class="card-body">
+              <h4 class="card-title">TaskFlow</h4>
+              <p class="card-text">A full-stack project management application that enables teams to collaborate in real-time. Features include user authentication, Kanban-style task boards with drag-and-drop, team management with role-based permissions, and real-time updates using WebSockets.</p>
+              <div class="tech-tags mb-3">
+                <span class="badge bg-dark me-1">React</span>
+                <span class="badge bg-dark me-1">Node.js</span>
+                <span class="badge bg-dark me-1">Express</span>
+                <span class="badge bg-dark">PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline-dark me-2"><i class="fab fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-accent"><i class="fas fa-external-link-alt me-1"></i>Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-6">
+          <div class="project-card card h-100 border-0 shadow-sm">
+            <img src="https://placehold.co/600x400/0f3460/ffffff?text=ShopEase+API" class="card-img-top" alt="ShopEase API">
+            <div class="card-body">
+              <h4 class="card-title">ShopEase API</h4>
+              <p class="card-text">A robust RESTful e-commerce backend API featuring comprehensive product and category management, shopping cart and wishlist functionality, secure payment integration with Stripe, JWT-based authentication, and an admin dashboard for complete inventory oversight.</p>
+              <div class="tech-tags mb-3">
+                <span class="badge bg-dark me-1">Node.js</span>
+                <span class="badge bg-dark me-1">Express</span>
+                <span class="badge bg-dark me-1">PostgreSQL</span>
+                <span class="badge bg-dark">Stripe</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline-dark me-2"><i class="fab fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-accent"><i class="fas fa-external-link-alt me-1"></i>Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-lg-6">
+          <div class="project-card card h-100 border-0 shadow-sm">
+            <img src="https://placehold.co/600x400/e94560/ffffff?text=DevConnect" class="card-img-top" alt="DevConnect">
+            <div class="card-body">
+              <h4 class="card-title">DevConnect</h4>
+              <p class="card-text">A social networking platform built for developers to connect and share knowledge. Features include user profiles with tech stack highlighting, a feed for posts and articles, comment and like system, follow/unfollow functionality, and a personalized content recommendation engine.</p>
+              <div class="tech-tags mb-3">
+                <span class="badge bg-dark me-1">React</span>
+                <span class="badge bg-dark me-1">Node.js</span>
+                <span class="badge bg-dark me-1">Express</span>
+                <span class="badge bg-dark">PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline-dark me-2"><i class="fab fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-accent"><i class="fas fa-external-link-alt me-1"></i>Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-lg-6">
+          <div class="project-card card h-100 border-0 shadow-sm">
+            <img src="https://placehold.co/600x400/1a1a2e/64ffda?text=BlogEngine" class="card-img-top" alt="BlogEngine">
+            <div class="card-body">
+              <h4 class="card-title">BlogEngine</h4>
+              <p class="card-text">A modern headless CMS built with a powerful markdown editor, category and tag management, SEO-optimized server-side rendering, a responsive React frontend, and a full admin panel for content moderation with integrated media library support.</p>
+              <div class="tech-tags mb-3">
+                <span class="badge bg-dark me-1">React</span>
+                <span class="badge bg-dark me-1">Node.js</span>
+                <span class="badge bg-dark me-1">Express</span>
+                <span class="badge bg-dark">PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm btn-outline-dark me-2"><i class="fab fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-accent"><i class="fas fa-external-link-alt me-1"></i>Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">Get In Touch</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <p class="text-center mb-4">Have a project in mind or just want to say hello? Send me a message!</p>
+          <form id="contactForm" class="contact-form">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control" id="subject" placeholder="Subject">
+              </div>
+              <div class="col-12">
+                <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+              </div>
+              <div class="col-12 text-center">
+                <button type="submit" class="btn btn-accent btn-lg px-5">Send Message</button>
+              </div>
+            </div>
+          </form>
+          <div class="social-links text-center mt-4">
+            <a href="#" class="social-icon mx-2" title="GitHub"><i class="fab fa-github fa-2x"></i></a>
+            <a href="#" class="social-icon mx-2" title="LinkedIn"><i class="fab fa-linkedin-in fa-2x"></i></a>
+            <a href="mailto:your-email@example.com" class="social-icon mx-2" title="Email"><i class="fas fa-envelope fa-2x"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer text-center py-4">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Your Name. All rights reserved.</p>
+      <p class="small text-muted mt-1">Freelance Full-Stack Developer</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
